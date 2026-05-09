@@ -1,0 +1,24 @@
+
+number a = 1;
+number b = 1;
+number c = 0;
+
+func add1(rhs, lhs) {
+    return = rhs + lhs;
+    return;
+}
+
+c = add1(b, c);
+
+anon add2 = (lhs, rhs) {rhs + lhs};
+c = add2(a, b);
+
+with (a as lhs, b as rhs){
+    lhs + rhs
+} into c;
+
+proc add4 {
+    c = a + b;
+}
+
+add4;
